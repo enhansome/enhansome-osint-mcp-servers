@@ -15,11 +15,11 @@
             "id": 1140843380,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T06:30:50Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-28T18:29:07Z",
+            "open_issues": 9,
             "owner": "mvanhorn",
             "repo": "last30days-skill",
-            "stars": 76419,
+            "stars": 76903,
             "topics": [
               "agent-skills",
               "artificial-intelligence",
@@ -170,7 +170,7 @@
             "open_issues": 4,
             "owner": "Xquik-dev",
             "repo": "x-twitter-scraper",
-            "stars": 229,
+            "stars": 228,
             "topics": [
               "agent-skill",
               "claude-code",
@@ -676,6 +676,100 @@
             ]
           },
           "first_seen": "2026-11-25T04:36:54.807Z"
+        },
+        {
+          "node_type": "item",
+          "title": "🆓💰 Telegram Channel & Message OSINT",
+          "description": "Read public Telegram channel metadata, paginated message history, outbound URLs, emails, and crypto addresses. 2 tools; hosted on Apify (OAuth or API token, free monthly credit) or stdio (). MCP: https://mcp.apify.com/?tools=church_of_loujess/telegram-scraper",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "MCP server for extracting public Telegram channel profiles, paginated message history, outbound URLs, emails, crypto addresses, and LLM-ready Markdown via Apify.",
+            "homepage": "https://apify.com/church_of_loujess/telegram-scraper",
+            "id": 1463225226,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-18T19:08:40Z",
+            "open_issues": 0,
+            "owner": "willowswt",
+            "repo": "telegram-osint-mcp",
+            "stars": 0,
+            "topics": [
+              "apify",
+              "crypto",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "osint",
+              "social-media",
+              "telegram",
+              "threat-intel"
+            ]
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
+        },
+        {
+          "node_type": "item",
+          "title": "🆓💰 GitHub Developer & Commit Email OSINT",
+          "description": "Extract public commit author emails via GitHub Atom feeds and patch inspection, plus linked profile bio, company, and personal site contacts. 2 tools; hosted on Apify (free monthly credit) or stdio (). MCP: https://mcp.apify.com/?tools=church_of_loujess/github-email-leads-scraper",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "MCP server for extracting verified developer/contributor emails from public GitHub repositories via commit .patch inspection and personal website crawling.",
+            "homepage": "https://apify.com/church_of_loujess/github-email-leads-scraper",
+            "id": 1463225379,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-18T19:08:51Z",
+            "open_issues": 0,
+            "owner": "willowswt",
+            "repo": "github-developer-leads-mcp",
+            "stars": 0,
+            "topics": [
+              "apify",
+              "b2b-leads",
+              "developer-relations",
+              "github",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "osint",
+              "recruiting"
+            ]
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
+        },
+        {
+          "node_type": "item",
+          "title": "🆓💰 TikTok Intelligence",
+          "description": "Search public TikTok videos and inspect spoken transcripts, creator profile links and emails, video comments, brand tags, and audio trends without logging in. 6 tools; needs an Apify token (free monthly credit, paid plans). MCP: https://church-of-loujess--tiktok-intelligence-mcp.apify.actor/mcp",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Streamable-HTTP & stdio MCP server for TikTok video search, spoken viral hook & transcript extraction, creator email discovery, buyer-intent comment mining, and sponsor spying.",
+            "homepage": "https://apify.com/church_of_loujess/tiktok-intelligence-mcp",
+            "id": 1463027281,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-18T19:00:53Z",
+            "open_issues": 0,
+            "owner": "willowswt",
+            "repo": "tiktok-intelligence-mcp",
+            "stars": 0,
+            "topics": [
+              "apify",
+              "claude-desktop",
+              "creator-economy",
+              "influencer-marketing",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "social-media",
+              "tiktok",
+              "viral-hooks"
+            ]
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
         }
       ],
       "title": "SOCMINT"
@@ -740,7 +834,7 @@
             "open_issues": 1,
             "owner": "zoomeye-ai",
             "repo": "mcp_zoomeye",
-            "stars": 85,
+            "stars": 86,
             "topics": [
               "cybersecurity",
               "osint",
@@ -1102,7 +1196,7 @@
             "open_issues": 194,
             "owner": "firecrawl",
             "repo": "firecrawl-mcp-server",
-            "stars": 7934,
+            "stars": 7946,
             "topics": [
               "batch-processing",
               "claude",
@@ -1420,11 +1514,11 @@
             "id": 1191114524,
             "language": "C#",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T03:28:13Z",
-            "open_issues": 43,
+            "last_commit": "2026-11-28T14:31:28Z",
+            "open_issues": 42,
             "owner": "daniel3303",
             "repo": "Equibles",
-            "stars": 248,
+            "stars": 249,
             "topics": [
               "ai",
               "ai-agents",
@@ -1954,6 +2048,38 @@
             ]
           },
           "first_seen": "2026-11-26T03:47:22.697Z"
+        },
+        {
+          "node_type": "item",
+          "title": "🆓💰 SEC EDGAR & UK Companies House",
+          "description": "Look up US SEC EDGAR 10-K/10-Q/8-K filings and XBRL facts, UK Companies House records and officers, and GLEIF global LEI ownership trees. 5 tools; needs an Apify token (free monthly credit, paid plans). MCP: https://church-of-loujess--sec-edgar-companies-house-mcp.apify.actor/mcp",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Streamable-HTTP & stdio MCP server for US SEC EDGAR 10-K/10-Q/8-K filings & XBRL financials, UK Companies House registries & officers, and GLEIF global LEI parent/subsidiary ownership trees.",
+            "homepage": "https://apify.com/church_of_loujess/sec-edgar-companies-house-mcp",
+            "id": 1463027491,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-18T19:00:56Z",
+            "open_issues": 0,
+            "owner": "willowswt",
+            "repo": "sec-edgar-companies-house-mcp",
+            "stars": 0,
+            "topics": [
+              "apify",
+              "companies-house",
+              "finance",
+              "fintech",
+              "gleif",
+              "mcp",
+              "mcp-server",
+              "model-context-protocol",
+              "sec-edgar",
+              "xbrl"
+            ]
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
         }
       ],
       "title": "Company Intelligence"
@@ -2270,7 +2396,7 @@
             "open_issues": 23,
             "owner": "OpenOSINT",
             "repo": "OpenOSINT",
-            "stars": 1975,
+            "stars": 1978,
             "topics": [
               "agent-skills",
               "ai-agent",
@@ -2416,7 +2542,7 @@
             "open_issues": 2,
             "owner": "frangelbarrera",
             "repo": "osint-agent-skills",
-            "stars": 58,
+            "stars": 59,
             "topics": [
               "ai-agent",
               "autonomous-agents",
@@ -2687,7 +2813,7 @@
             "open_issues": 3,
             "owner": "marc-shade",
             "repo": "world-intel-mcp",
-            "stars": 1088,
+            "stars": 1090,
             "topics": [
               "ai-tools",
               "ai-watch",
@@ -2801,6 +2927,76 @@
       "items": [
         {
           "node_type": "item",
+          "title": "💰 Yandex Reverse Image Search",
+          "description": "Unofficial Yandex reverse image search from a public image URL: pages where the image appears, visually similar images, other sizes, image tags and matching shop products. Hosted on Apify (OAuth or API token). MCP: https://mcp.apify.com/?tools=johnvc/yandex-reverse-image-search",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "AlphaOSINT remote MCP servers in the official MCP Registry (io.github.johnisanerd/*): tools, parameters, setup and pricing for each",
+            "homepage": null,
+            "id": 1455678498,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-11-21T16:51:47Z",
+            "open_issues": 0,
+            "owner": "johnisanerd",
+            "repo": "alphaosint-mcp-servers",
+            "stars": 0,
+            "topics": []
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
+        }
+      ],
+      "title": "Media Verification & Provenance"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
+          "title": "📦🆓 Claudii Exploratores",
+          "description": "Offline OSINT suite for Claude (Agent Skill + MCP server) over 909 curated search-URL templates in 26 categories, synced weekly from the Exploratores toolkit. Classifies an indicator and builds only the links that fit it, flagging sources that are geo-locked, Tor-only or login-only. Never fetches; read-only. Also an offline IBAN check and a reversible PII redactor. Python, AGPL-3.0. Alpha.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "OSINT suite for Claude — 909 curated OSINT tools from Exploratores as an Agent Skill + offline MCP server: indicator classifier, URL builder with VPN/geo-lock warnings, IBAN check, PII redactor. ALPHA.",
+            "homepage": "https://github.com/SOsintOps/claudii-exploratores/blob/main/docs/faq.md",
+            "id": 1296390238,
+            "language": "Python",
+            "license": "AGPL-3.0",
+            "last_commit": "2026-11-22T01:21:10Z",
+            "open_issues": 0,
+            "owner": "SOsintOps",
+            "repo": "claudii-exploratores",
+            "stars": 26,
+            "topics": [
+              "ai-agents",
+              "claude",
+              "claude-skill",
+              "geolocation",
+              "iban",
+              "investigation",
+              "mcp",
+              "model-context-protocol",
+              "osint",
+              "osint-tools",
+              "pii-redaction",
+              "python",
+              "reconnaissance",
+              "threat-intelligence",
+              "vpn"
+            ]
+          },
+          "first_seen": "2026-11-29T02:39:55.496Z"
+        }
+      ],
+      "title": "Meta / Discovery"
+    },
+    {
+      "description": null,
+      "items": [
+        {
+          "node_type": "item",
           "title": "💰 The Stall",
           "description": "Multi-tool blockchain OSINT server: OFAC sanctions screening (19,000+ SDN entries, fuzzy name match + AKA aliases), wallet risk scoring, agent KYA trust scoring, EVM and Solana transaction intelligence, and token security analysis. Pay-per-call via x402 USDC micropayments on Base — no accounts or API keys. MCP: https://the-stall.intuitek.ai/mcp",
           "children": [],
@@ -2884,7 +3080,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:33:20.470Z",
+    "last_updated": "2026-11-29T02:39:55.496Z",
     "original_repository_info": {
       "archived": false,
       "description": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
@@ -2892,11 +3088,11 @@
       "id": 956668631,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-25T19:58:36Z",
-      "open_issues": 14,
+      "last_commit": "2026-11-28T11:24:07Z",
+      "open_issues": 11,
       "owner": "soxoj",
       "repo": "awesome-osint-mcp-servers",
-      "stars": 557,
+      "stars": 558,
       "topics": [
         "awesome",
         "awesome-ai",
@@ -2916,7 +3112,7 @@
         "osint-tools"
       ]
     },
-    "original_repository_sha": "04c1ec795e539329d81e27990a486f598d47f6b8",
+    "original_repository_sha": "9182a4075b46d8667b1bb3ed92a155b474433018",
     "enhanced_repository": "enhansome/enhansome-osint-mcp-servers",
     "enhanced_repository_description": null,
     "title": "Awesome OSINT MCP Servers with stars"
